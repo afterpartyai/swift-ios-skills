@@ -1,6 +1,6 @@
 # Swift iOS Skills — Agent Skills for iOS 26+ & SwiftUI Development
 
-[![GitHub stars](https://img.shields.io/github/stars/dpearson2699/swift-ios-skills)](https://github.com/dpearson2699/swift-ios-skills/stargazers)
+[![GitHub stars](https://img.shields.io/github/stars/dpearson2699/swift-ios-skills)](https://github.com/dpearson2699/swift-ios-skills/stargazers) [![Listed on SS33](https://ss33.ai/api/v1/ss33/badge/dpearson2699.svg)](https://ss33.ai/skills/by/dpearson2699)
 [![Swift 6.3](https://img.shields.io/badge/Swift-6.3-F05138.svg?logo=swift&logoColor=white)](https://swift.org)
 [![Platform](https://img.shields.io/badge/Platform-iOS%20%7C%20iPadOS%20%7C%20macOS-000000.svg?logo=apple)](https://developer.apple.com)
 [![Claude Code](https://img.shields.io/badge/Claude%20Code-compatible-d97757.svg?logo=anthropic)](https://claude.ai/code)
